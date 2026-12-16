@@ -20,7 +20,7 @@
     apply();
   });
 
-  const menu = $('#menu'), burger = $('#burger');
+  const menu = $('#mnav'), burger = $('#burger');
   const toggle = open => { menu.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); };
   burger.addEventListener('click', () => toggle(!menu.classList.contains('open')));
   menu.addEventListener('click', e => { if (e.target.closest('a')) toggle(false); });
